@@ -23,10 +23,10 @@ h1 {
 }
 
 /* Table of traits */
-table { text-align: center; border-collapse: collapse; margin: 0 auto 1em; }
-th, td { border-right: 4px solid #fff; }
+table { text-align: center; margin: 0 auto 1em; background: transparent; }
+th, td { border-radius: 8px; }
 th { padding: .5em; text-align: right; background: #ddd; }
-tr { border-top: 2px solid #fff; background: #eee; }
+td { background: #eee; }
 input[type="checkbox"] { display: none; }
 input[type="checkbox"]:checked + label { background: rgb(160, 210, 160); }
 label {
@@ -34,6 +34,7 @@ label {
   padding: .5em;
   user-select: none;
   min-width: 5.75em;
+  border-radius: 8px;
 }
 
 /* Results graphs */
