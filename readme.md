@@ -27,6 +27,7 @@ Your final score (from 100) for each “social class” is shown after you’ve 
 - Bess Keller (2006). “Payne’s Pursuit”, Education Week. Available at [edweek.org/leadership/paynes-pursuit/2006/05](https://www.edweek.org/leadership/paynes-pursuit/2006/05)
 - For more references see the [Ruby K. Payne Wikipedia page](https://en.wikipedia.org/wiki/Ruby_K._Payne)
 - [SVG to PNG free online converter](https://svgtopng.com/) and [OGP image previewer](https://rakko.tools/en/tools/ogp-previewer)
+- [OGP Checker](https://web-toolbox.dev/en/tools/ogp-checker)
 
 ---
 
