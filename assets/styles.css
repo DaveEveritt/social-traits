@@ -1,5 +1,28 @@
 html { font-family: sans-serif; text-align: center; }
 body { background: #eefefe; }
+h1 {
+  margin-bottom: 0;
+  height: 1em;
+}
+/* Info link button in heading */
+.info {
+  display: inline-block;
+  font-size: 50%;
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 50%;
+  background: rgb(86, 108, 207);
+  color: #FFF;
+  margin-left: .75em;
+  text-decoration: none;
+  font-style: italic;
+  font-family: 'Times New Roman', Times, serif;
+}
+.info:hover {
+  background: rgb(52, 66, 126);
+}
+
+/* Table of traits */
 table { text-align: center; border-collapse: collapse; margin: 0 auto 1em; }
 th, td { border-right: 4px solid #fff; }
 th { padding: .5em; text-align: right; background: #ddd; }
@@ -12,30 +35,12 @@ label {
   user-select: none;
   min-width: 5.75em;
 }
-h1 {
-  margin-bottom: 0;
-  height: 1em;
-}
+
+/* Results graphs */
 .results {
   display: flex;
   margin: 0 auto;
   width: 450px;
-}
-.info {
-  display: inline-block;
-  font-size: 50%;
-  width: 1.1em;
-  height: 1.1em;
-  border-radius: 50%;
-  background: rgb(86, 108, 207);
-  color: #FFF;
-  margin-left: .75em;
-  text-decoration: none;
-  font-style: italic;
-  font-family:'Times New Roman', Times, serif;
-}
-.info:hover {
-  background: rgb(52, 66, 126);
 }
 .results figure {
   margin: 0 4px;
@@ -53,6 +58,7 @@ h1 {
   background: rgb(160, 210, 160);
 }
 
+/* Form buttons */
 button {
   font-size: inherit;
   border: 1px solid #666;
