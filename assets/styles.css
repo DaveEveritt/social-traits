@@ -3,6 +3,7 @@ body { background: #eefefe; }
 h1 {
   margin-bottom: 0;
   height: 1em;
+  font-size: 8.75vw;
 }
 /* Info link button in heading */
 .info {
@@ -13,7 +14,7 @@ h1 {
   border-radius: 50%;
   background: rgb(86, 108, 207);
   color: #FFF;
-  margin-left: .75em;
+  margin-left: .25em;
   text-decoration: none;
   font-style: italic;
   font-family: 'Times New Roman', Times, serif;
@@ -23,15 +24,25 @@ h1 {
 }
 
 /* Table of traits */
-table { text-align: center; margin: 0 auto 1em; background: transparent; }
-th, td { border-radius: 8px; }
-th { padding: .5em; text-align: right; background: #ddd; }
+table {
+  text-align: center;
+  margin: 0 auto 1em;
+  background: transparent;
+  font-size: .82em;
+  width: 98%;
+}
+th {
+  padding: .5em .2em;
+  text-align: right;
+  background: #ddd;
+}
 td { background: #eee; }
+th, td { border-radius: 8px; }
 input[type="checkbox"] { display: none; }
 input[type="checkbox"]:checked + label { background: rgb(160, 210, 160); }
 label {
   display: block;
-  padding: .5em;
+  padding: .5em .2em;
   user-select: none;
   min-width: 5.75em;
   border-radius: 8px;
@@ -41,7 +52,7 @@ label {
 .results {
   display: flex;
   margin: 0 auto;
-  width: 450px;
+  width: 90%;
 }
 .results figure {
   margin: 0 4px;
@@ -62,13 +73,46 @@ label {
 /* Form buttons */
 button {
   font-size: inherit;
-  border: 1px solid #666;
+  font-weight: bold;
+  border: 1px solid transparent;
   border-radius: 4px;
-  background: #ddd;
+  background: rgb(160, 210, 160);
   width: 8em;
   height: 2em;
   margin: 0 6px
 }
-button:hover {
-  background: rgb(160, 210, 160);
+button#clear {
+  background: rgb(250, 120, 160);
+}
+
+
+/* ----- above 470px ----- */
+@media (min-width: 470px) {
+  table {
+    font-size: 1em;
+  }
+  th {
+    padding: .5em;
+  }
+}
+
+/* ----- above 680px ----- */
+@media (min-width: 600px) {
+  h1 {
+    font-size: 2.5em;
+  }
+  table {
+    margin: 0 auto 1em;
+    max-width: 750px;
+  }
+  label {
+    padding: .5em .5em;
+    min-width: 5.75em;
+  }
+  button:hover {
+    border-color: #666;
+  }
+  .results {
+      max-width: 600px;
+  }
 }
