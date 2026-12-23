@@ -1,5 +1,16 @@
-html { font-family: sans-serif; text-align: center; }
-body { background: #eefefe; }
+:root {
+  --bluey: rgb(85, 85, 204);
+  --ltbluey: rgb(86, 108, 207);
+  --plbluey: rgb(119, 143, 251);
+  --vplbluey: rgb(129, 153, 256);
+  --lilac: #d6abff;
+}
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #d5abff;
+  background-image: linear-gradient(to top, var(--lilac), var(--vplbluey));
+}
 h1 {
   margin-bottom: 0;
   height: 1em;
@@ -12,8 +23,8 @@ h1 {
   width: 1.1em;
   height: 1.1em;
   border-radius: 50%;
-  background: rgb(86, 108, 207);
-  color: #FFF;
+  background: var(--bluey);
+  color: #fff;
   margin-left: .25em;
   text-decoration: none;
   font-style: italic;
@@ -34,12 +45,13 @@ table {
 th {
   padding: .5em .2em;
   text-align: right;
-  background: #ddd;
+  background: var(--ltbluey);
+  color: #fff;
 }
 td { background: #eee; }
 th, td { border-radius: 8px; }
 input[type="checkbox"] { display: none; }
-input[type="checkbox"]:checked + label { background: rgb(160, 210, 160); }
+input[type="checkbox"]:checked + label { background: var(--plbluey); }
 label {
   display: block;
   padding: .5em .2em;
@@ -67,23 +79,24 @@ label {
   box-sizing: border-box;
   padding-top: .25em;
   height: 2px;
-  background: rgb(160, 210, 160);
+  background: var(--ltbluey);
+
 }
 
 /* Form buttons */
 button {
   font-size: inherit;
   font-weight: bold;
-  color: #000;
   border: 1px solid transparent;
   border-radius: 4px;
-  background: rgb(160, 210, 160);
+  background: var(--ltbluey);
+  color: #fff;
   width: 8em;
   height: 2em;
   margin: 0 6px
 }
 button#clear {
-  background: rgb(250, 120, 160);
+  background: rgb(253, 90, 234);
 }
 
 
@@ -111,7 +124,7 @@ button#clear {
     min-width: 5.75em;
   }
   button:hover {
-    border-color: #666;
+    border-color: #333;
   }
   .results {
       max-width: 600px;
